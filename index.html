@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="StudySync helps students plan smarter, stay on top of deadlines, and build better study habits.">
+  <title>StudySync — Study Smarter, Manage Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+  <main id="landing-view" class="landing-view">
+    <header class="landing-header">
+      <a class="brand" href="#" aria-label="StudySync home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h6"/></svg></span>
+        <span>Study<span class="brand-accent">Sync</span></span>
+      </a>
+      <nav class="landing-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+      <div class="landing-actions">
+        <button class="btn btn-ghost" data-auth="login">Log in</button>
+        <button class="btn btn-primary" data-auth="register">Get started <span aria-hidden="true">→</span></button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Your personal study system</div>
+        <h1>Make every study<br>session <span class="gradient-text">count.</span></h1>
+        <p class="hero-description">A calmer way to manage assignments, plan your week, and stay ahead of every deadline. Your goals, finally in sync.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" data-auth="register">Build my study plan <span aria-hidden="true">→</span></button>
+          <button class="btn btn-soft btn-large" data-auth="demo"><span class="play-icon">▶</span> Explore demo</button>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><span>A</span><span>M</span><span>J</span><span>+</span></div><span>Made for students who want to feel on top of it.</span></div>
+      </div>
+      <div class="hero-visual" aria-label="StudySync dashboard preview">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="preview-card">
+          <div class="preview-top"><div><div class="preview-kicker">MONDAY, OCTOBER 21</div><h3>Your week, in focus</h3></div><span class="sun-icon">☀</span></div>
+          <div class="preview-progress"><span>Weekly study goal</span><strong>7.5 <small>/ 10 hrs</small></strong></div>
+          <div class="progress-track"><span></span></div>
+          <div class="preview-task-label">UP NEXT <span>See all <b>→</b></span></div>
+          <div class="preview-task"><span class="task-check"></span><span class="preview-task-icon purple">✦</span><div><strong>Organic chemistry review</strong><small>Chemistry · 45 min</small></div><span class="task-time">10:30</span></div>
+          <div class="preview-task"><span class="task-check"></span><span class="preview-task-icon blue">▤</span><div><strong>Research paper outline</strong><small>Literature · 1 hr</small></div><span class="task-time">13:00</span></div>
+          <div class="preview-task"><span class="task-check"></span><span class="preview-task-icon peach">⌁</span><div><strong>Calculus problem set</strong><small>Mathematics · 50 min</small></div><span class="task-time">15:15</span></div>
+          <div class="preview-footer"><span class="mini-spark">✦</span> You're building great momentum</div>
+        </div>
+        <div class="float-card float-deadline"><span class="float-icon">◷</span><div><strong>Deadline in 2 days</strong><small>Physics lab report</small></div></div>
+        <div class="float-card float-focus"><span class="float-check">✓</span><div><strong>Focus streak</strong><small>4 days in a row</small></div></div>
+      </div>
+      <div class="hero-backdrop"></div>
+    </section>
+
+    <section class="trust-strip" id="how-it-works"><span>LESS STRESS, MORE PROGRESS</span><div><span>✦ Smart planning</span><span>◷ Deadline aware</span><span>↗ Progress you can see</span><span>♡ Built for balance</span></div></section>
+
+    <section id="features" class="features-section">
+      <div class="section-heading"><span class="eyebrow">A better rhythm starts here</span><h2>Everything you need to<br><span class="gradient-text">study with intention.</span></h2><p>Less time organizing your life. More time doing your best work.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon icon-purple">✦</span><h3>Plan with a purpose</h3><p>Turn a busy week into a clear, doable study plan that works around your deadlines.</p><span class="feature-arrow">↗</span></article>
+        <article class="feature-card"><span class="feature-icon icon-blue">◷</span><h3>Never miss a moment</h3><p>Keep assignments and exams visible with thoughtful reminders before they sneak up.</p><span class="feature-arrow">↗</span></article>
+        <article class="feature-card"><span class="feature-icon icon-peach">↻</span><h3>Reset, don't fall behind</h3><p>Missed a session? Smart Deadline Rescue finds a fresh slot so you can keep going.</p><span class="feature-arrow">↗</span></article>
+        <article class="feature-card"><span class="feature-icon icon-mint">↗</span><h3>See your progress</h3><p>Notice the small wins, follow your focus, and make your next week even better.</p><span class="feature-arrow">↗</span></article>
+      </div>
+    </section>
+    <footer class="landing-footer"><a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg></span><span>Study<span class="brand-accent">Sync</span></span></a><span>Study smarter, manage better, achieve more.</span><span>Made for your next big thing.</span></footer>
+  </main>
+
+  <div id="app-view" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand sidebar-brand" href="#" data-view-link="dashboard"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h6"/></svg></span><span>Study<span class="brand-accent">Sync</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Dashboard navigation">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-view="tasks"><span class="nav-icon">▤</span>My tasks<span class="nav-count" id="nav-task-count">0</span></button>
+        <button class="nav-item" data-view="timetable"><span class="nav-icon">▦</span>Timetable</button>
+        <button class="nav-item" data-view="analytics"><span class="nav-icon">↗</span>Analytics</button>
+      </nav>
+      <div class="workspace-label tools-label">YOUR TOOLS</div>
+      <nav class="side-nav" aria-label="Study tools">
+        <button class="nav-item" data-view="assistant"><span class="nav-icon">✦</span>AI study buddy<span class="nav-new">AI</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip"><div class="tip-spark">✦</div><strong>Small steps add up.</strong><p>A little progress each day leads to big results.</p><div class="tip-dots"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+        <button id="logout-button" class="nav-item logout-button"><span class="nav-icon">↪</span>Log out</button>
+        <div class="sidebar-user"><span class="user-avatar" id="user-avatar">A</span><span class="user-details"><strong id="sidebar-user-name">Student</strong><small>Student account</small></span><span class="user-menu-dot">···</span></div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar"><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="breadcrumb-current">Overview</strong></div><div class="topbar-actions"><button class="icon-button notification-button" id="notification-button" aria-label="View deadline reminders"><span>♧</span><i id="notification-dot" class="notification-dot hidden"></i></button><span class="topbar-divider"></span><span class="topbar-greeting">Your week is looking good <span>✦</span></span><span class="user-avatar small-avatar" id="topbar-avatar">A</span></div></header>
+      <main class="content">
+        <section class="page-view" id="view-dashboard">
+          <div class="welcome-row"><div><div class="eyebrow date-eyebrow" id="today-label">YOUR STUDY SPACE</div><h1>Good morning, <span id="welcome-name">there</span> <span class="wave">✦</span></h1><p>One step at a time. Here's what's happening with your studies.</p></div><button class="btn btn-primary" data-open-task><span>＋</span> Add a task</button></div>
+          <div class="stat-grid">
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">Total tasks</span><span class="stat-icon stat-violet">▤</span></div><div class="stat-number" id="stat-total">0</div><div class="stat-foot"><span class="stat-muted" id="stat-total-note">Tasks in your study list</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">Completed</span><span class="stat-icon stat-mint">✓</span></div><div class="stat-number" id="stat-completed">0</div><div class="stat-foot"><span class="stat-positive">You're making progress</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">Coming up</span><span class="stat-icon stat-blue">◷</span></div><div class="stat-number" id="stat-upcoming">0</div><div class="stat-foot"><span class="stat-muted">Due in the next 7 days</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">Overdue</span><span class="stat-icon stat-peach">!</span></div><div class="stat-number" id="stat-overdue">0</div><div class="stat-foot"><span class="stat-muted" id="stat-rate">0% completion rate</span></div></article>
+          </div>
+          <div id="reminder-banner" class="reminder-banner hidden"><span class="reminder-banner-icon">◷</span><div><strong id="reminder-title">A deadline is coming up</strong><p id="reminder-copy">Take a look at your tasks and plan some focused time.</p></div><button class="text-button" data-view-link="tasks">Review tasks <span>→</span></button><button class="banner-close" id="dismiss-reminders" aria-label="Dismiss reminder">×</button></div>
+          <div class="dashboard-grid">
+            <section class="panel task-panel"><div class="panel-heading"><div><h2>Today's focus</h2><p>A clear plan makes all the difference.</p></div><button class="text-button" data-view-link="tasks">View all <span>→</span></button></div><div id="dashboard-task-list" class="task-list"></div><div id="dashboard-empty" class="empty-state hidden"><span class="empty-illustration">✦</span><strong>Your next great session starts here.</strong><p>Add a task or generate a timetable to get started.</p><button class="btn btn-soft btn-small" data-open-task>Add your first task</button></div></section>
+            <section class="panel progress-panel"><div class="panel-heading"><div><h2>Your progress</h2><p>Completed study tasks this week</p></div><span class="period-pill">This week <span>⌄</span></span></div><div class="chart-wrap"><canvas id="weekly-chart" aria-label="Completed tasks by day this week"></canvas></div><div class="chart-summary"><span class="summary-dot"></span><span>Tasks completed</span><strong id="weekly-total">0</strong><small>this week</small></div></section>
+          </div>
+          <div class="dashboard-grid lower-grid">
+            <section class="panel rescue-panel"><div class="panel-heading"><div><h2>Smart Deadline Rescue <span class="sparkle-inline">✦</span></h2><p>Missed a session? Let's find a new moment.</p></div><span class="rescue-badge">SMART PLAN</span></div><div id="rescue-content" class="rescue-content"><div class="rescue-empty-icon">↻</div><div><strong>Checking your study plan</strong><p>We'll look for any missed sessions and find room to reset.</p></div></div><div id="rescue-list" class="rescue-list"></div></section>
+            <section class="panel priorities-panel"><div class="panel-heading"><div><h2>Task priorities</h2><p>What's on your plate</p></div><button class="icon-button mini-icon-button" data-view-link="tasks" aria-label="View tasks">···</button></div><div class="priority-chart-wrap"><canvas id="priority-chart" aria-label="Tasks by priority"></canvas><div class="doughnut-center"><strong id="priority-total">0</strong><span>tasks</span></div></div><div class="priority-legend"><span><i class="legend-dot high-dot"></i>High <strong id="priority-high">0</strong></span><span><i class="legend-dot medium-dot"></i>Medium <strong id="priority-medium">0</strong></span><span><i class="legend-dot low-dot"></i>Low <strong id="priority-low">0</strong></span></div></section>
+          </div>
+        </section>
+
+        <section class="page-view hidden" id="view-tasks">
+          <div class="page-title-row"><div><div class="eyebrow">STAY ONE STEP AHEAD</div><h1>My tasks</h1><p>Everything you need to do, all in one place.</p></div><button class="btn btn-primary" data-open-task><span>＋</span> Add a task</button></div>
+          <div class="task-toolbar"><div class="filter-tabs"><button class="filter-tab active" data-filter="all">All tasks</button><button class="filter-tab" data-filter="pending">To do</button><button class="filter-tab" data-filter="completed">Completed</button></div><label class="search-field"><span>⌕</span><input id="task-search" type="search" placeholder="Search tasks..." aria-label="Search tasks"></label></div>
+          <div class="panel all-tasks-panel"><div id="all-task-list" class="all-task-list"></div><div id="tasks-empty" class="empty-state hidden"><span class="empty-illustration">▤</span><strong>No tasks here just yet.</strong><p>Add a task to give your study session a direction.</p><button class="btn btn-soft btn-small" data-open-task>Add a task</button></div></div>
+        </section>
+
+        <section class="page-view hidden" id="view-timetable">
+          <div class="page-title-row"><div><div class="eyebrow">MAKE TIME FOR WHAT MATTERS</div><h1>Your timetable</h1><p>A balanced plan, built around your deadlines and study time.</p></div><button id="generate-timetable" class="btn btn-primary"><span>✦</span> Generate my week</button></div>
+          <div class="planner-settings panel"><div><span class="settings-icon">⌘</span><div><strong>Make it work for you</strong><small>Choose a daily study goal and your available hours.</small></div></div><label>Plan for <select id="schedule-days"><option value="7">7 days</option><option value="5">5 days</option><option value="10">10 days</option><option value="14">14 days</option></select></label><label>Daily study time <select id="schedule-hours"><option value="2">2 hours</option><option value="3" selected>3 hours</option><option value="4">4 hours</option><option value="5">5 hours</option><option value="6">6 hours</option></select></label><label>Study from <input id="schedule-start" type="time" value="09:00"></label><label>Until <input id="schedule-end" type="time" value="20:00"></label></div>
+          <div class="schedule-notice"><span>✦</span> Your timetable prioritizes high-impact tasks and fits each session before its deadline.</div>
+          <div id="timetable-content" class="timetable-content"></div>
+          <div id="timetable-empty" class="panel empty-state"><span class="empty-illustration">▦</span><strong>Your week has room to take shape.</strong><p>Add some tasks, then let StudySync find the time for them.</p><button class="btn btn-soft btn-small" data-open-task>Add your first task</button></div>
+        </section>
+
+        <section class="page-view hidden" id="view-analytics">
+          <div class="page-title-row"><div><div class="eyebrow">YOUR EFFORT, MADE VISIBLE</div><h1>Progress &amp; insights</h1><p>Every focused session is a step forward. Here's yours.</p></div><span class="period-pill">This week <span>⌄</span></span></div>
+          <div class="stat-grid analytics-stats"><article class="stat-card"><div class="stat-top"><span class="stat-label">Completion rate</span><span class="stat-icon stat-violet">↗</span></div><div class="stat-number"><span id="analytics-rate">0</span><small class="number-suffix">%</small></div><div class="stat-foot"><span class="stat-muted">Of all your tasks</span></div></article><article class="stat-card"><div class="stat-top"><span class="stat-label">Study time logged</span><span class="stat-icon stat-blue">◷</span></div><div class="stat-number"><span id="analytics-hours">0</span><small class="number-suffix">h</small></div><div class="stat-foot"><span class="stat-muted">From completed tasks</span></div></article><article class="stat-card"><div class="stat-top"><span class="stat-label">Tasks completed</span><span class="stat-icon stat-mint">✓</span></div><div class="stat-number" id="analytics-completed">0</div><div class="stat-foot"><span class="stat-muted">You showed up for yourself</span></div></article></div>
+          <div class="analytics-grid"><section class="panel"><div class="panel-heading"><div><h2>Your study rhythm</h2><p>Tasks completed each day this week</p></div><span class="chart-legend"><i></i>Completed</span></div><div class="analytics-chart-wrap"><canvas id="analytics-weekly-chart" aria-label="Weekly completed study tasks"></canvas></div></section><section class="panel"><div class="panel-heading"><div><h2>Priority balance</h2><p>How your tasks are distributed</p></div></div><div class="analytics-priority-wrap"><canvas id="analytics-priority-chart" aria-label="Study tasks by priority"></canvas></div><div class="priority-legend"><span><i class="legend-dot high-dot"></i>High <strong id="analytics-high">0</strong></span><span><i class="legend-dot medium-dot"></i>Medium <strong id="analytics-medium">0</strong></span><span><i class="legend-dot low-dot"></i>Low <strong id="analytics-low">0</strong></span></div></section></div>
+        </section>
+
+        <section class="page-view hidden" id="view-assistant">
+          <div class="page-title-row"><div><div class="eyebrow">A LITTLE HELP GOES A LONG WAY</div><h1>Your AI study buddy <span class="sparkle-inline">✦</span></h1><p>Ask for study strategies, topic breakdowns, or a fresh perspective.</p></div><span class="ai-status"><i></i> Configured via your AI provider</span></div>
+          <div class="assistant-layout"><div class="assistant-intro"><div class="assistant-orb"><span>✦</span></div><h2>What would you like to<br>work through?</h2><p>I'm here to help you think through a study plan, tackle a tricky subject, or find a way to get started.</p><div class="suggestion-list"><button class="suggestion-chip" data-prompt="Help me make a focused 45-minute study plan for my next task.">✦ &nbsp; Make a focused study plan <span>→</span></button><button class="suggestion-chip" data-prompt="What are some effective ways to remember difficult concepts?">▤ &nbsp; Remember tricky concepts <span>→</span></button><button class="suggestion-chip" data-prompt="I'm feeling overwhelmed by my assignments. Help me figure out a first step.">♡ &nbsp; Find a first step <span>→</span></button></div></div>
+            <div class="chat-panel panel"><div class="chat-header"><span class="chat-avatar">✦</span><div><strong>StudySync assistant</strong><small>Provider status is checked before each reply</small></div><span class="chat-availability"><i></i> Checking status</span></div><div id="chat-messages" class="chat-messages"><div class="chat-welcome"><span class="assistant-message-icon">✦</span><div><strong>Hi there! What are you studying today?</strong><p>Your upcoming tasks are available as context, so you can ask for advice that fits your week.</p></div></div></div><form id="chat-form" class="chat-form"><textarea id="chat-input" rows="1" maxlength="2000" placeholder="Ask your study buddy anything..." aria-label="Message your AI study buddy"></textarea><button type="submit" class="send-button" aria-label="Send message">↑</button><div class="chat-disclaimer">AI can make mistakes. Double-check important information.</div></form></div>
+          </div>
+        </section>
+        <footer class="app-footer"><span>Made for your next big thing.</span><span>StudySync <b>·</b> Study smarter, manage better, achieve more.</span></footer>
+      </main>
+    </div>
+  </div>
+
+  <div id="auth-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="modal auth-modal"><button class="modal-close" data-close-modal aria-label="Close dialog">×</button><a class="brand modal-brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg></span><span>Study<span class="brand-accent">Sync</span></span></a><div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div><h2 id="auth-title">Welcome back</h2><p id="auth-subtitle">A little structure goes a long way.</p>
+      <form id="auth-form"><label id="auth-name-wrap" class="form-field hidden">Your name<input id="auth-name" name="name" autocomplete="name" maxlength="80" placeholder="e.g. Alex Morgan"></label><label class="form-field">Email address<input id="auth-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@school.edu"></label><label class="form-field">Password<input id="auth-password" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" placeholder="At least 8 characters"></label><div id="auth-error" class="form-error hidden" role="alert"></div><button id="auth-submit" class="btn btn-primary btn-full" type="submit">Log in <span>→</span></button></form>
+      <p class="auth-switch"><span id="auth-switch-copy">New to StudySync?</span> <button id="auth-switch" class="inline-button">Create an account</button></p><div class="auth-divider"><span>or explore first</span></div><button class="btn btn-demo btn-full" data-auth="demo"><span>✦</span> Continue with demo account</button><p class="demo-hint">Demo account is shared on this local installation.</p>
+    </div>
+  </div>
+
+  <div id="task-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="task-modal-title">
+    <div class="modal task-modal"><button class="modal-close" data-close-modal aria-label="Close dialog">×</button><div class="eyebrow">MAKE A LITTLE PROGRESS</div><h2 id="task-modal-title">Add a task</h2><p>Break it down, set a date, and make it yours.</p>
+      <form id="task-form"><input id="task-id" type="hidden"><label class="form-field">Task name<input id="task-title" required maxlength="120" placeholder="e.g. Review chapter 4 notes"></label>
+        <div class="form-row"><label class="form-field">Subject<input id="task-subject" required maxlength="80" placeholder="e.g. Biology"></label><label class="form-field">Task type<select id="task-category"><option>Study</option><option>Assignment</option><option>Exam</option><option>Revision</option></select></label></div>
+        <div class="form-row"><label class="form-field">Priority<select id="task-priority"><option>Medium</option><option>High</option><option>Low</option></select></label><label class="form-field">Estimated time<select id="task-duration"><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60" selected>1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option><option value="180">3 hours</option><option value="240">4 hours</option></select></label></div>
+        <label class="form-field">Deadline <span class="optional-label">optional</span><input id="task-deadline" type="datetime-local"></label><label class="form-field">Notes <span class="optional-label">optional</span><textarea id="task-notes" maxlength="1000" rows="3" placeholder="What would make this task easier to start?"></textarea></label><div id="task-error" class="form-error hidden" role="alert"></div><div class="modal-actions"><button type="button" class="btn btn-soft" data-close-modal>Cancel</button><button id="task-submit" type="submit" class="btn btn-primary">Save task <span>→</span></button></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title"><div class="modal confirm-modal"><span class="confirm-icon">!</span><h2 id="confirm-title">Delete this task?</h2><p>This task will be permanently removed from your study list.</p><div class="modal-actions"><button class="btn btn-soft" data-close-modal>Keep task</button><button id="confirm-delete" class="btn btn-danger">Delete task</button></div></div></div>
+</body>
+</html>
