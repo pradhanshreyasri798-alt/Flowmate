@@ -13,7 +13,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 
 BASE_DIR = Path(__file__).resolve().parent
 INSTANCE_DIR = BASE_DIR / "instance"
-DATABASE = Path(os.environ.get("STUDYSYNC_DATABASE", INSTANCE_DIR / "studysync.db"))
+DATABASE = Path(os.environ.get("STUDYSYNC_DATABASE", "/tmp/flowmate.db" if os.environ.get("VERCEL") else INSTANCE_DIR / "studysync.db"))
 DEMO_EMAIL = "demo@studysync.app"
 DEMO_PASSWORD = "StudySync123!"
 
